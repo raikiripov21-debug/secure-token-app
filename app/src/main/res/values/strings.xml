@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">SecureToken</string>
+    <string name="title_token_management">Configurar Token</string>
+    <string name="title_secure_action">Acción Segura</string>
+    <string name="btn_configure_token">Configurar Token</string>
+    <string name="btn_run_secure_action">Ejecutar Acción Segura</string>
+    <string name="btn_save_token">Guardar Token</string>
+    <string name="btn_clear_token">Limpiar Token</string>
+    <string name="hint_token">Ingresa tu token</string>
+    <string name="msg_token_saved">Token guardado de forma segura</string>
+    <string name="msg_token_cleared">Token eliminado</string>
+    <string name="msg_token_empty">El token no puede estar vacío</string>
+    <string name="msg_no_token">No hay token configurado. Configúralo primero.</string>
+    <string name="msg_request_failed">Error en la solicitud: %1$s</string>
+    <string name="msg_loading">Ejecutando acción segura…</string>
+</resources>
